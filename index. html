@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#762c32">
+  <title>Our Little Archive ♡</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;500;600;700&family=DM+Serif+Display:ital@0;1&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+  <div class="grain"></div>
+
+  <!-- Floating crab characters -->
+  <div class="crab-character crab-left">
+    <img src="images/crab-boy.png" alt="Little crab">
+    <span>little explorer ✳</span>
+  </div>
+
+  <div class="crab-character crab-right">
+    <img src="images/crab-flower.png" alt="Flower crab">
+    <span>flower friend ♡</span>
+  </div>
+
+  <header>
+    <div class="logo">✳ little archive</div>
+    <div class="header-note">EST. IN LITTLE MOMENTS</div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-decoration">✿</div>
+
+    <div class="tiny-label">
+      A PLACE BETWEEN YESTERDAY & FOREVER
+    </div>
+
+    <h1>
+      Somewhere,<br>
+      in our little <i>universe.</i>
+    </h1>
+
+    <p>
+      Not everything needs a caption.<br>
+      Some things are better left as memories.
+    </p>
+
+    <button class="main-button" id="explore">
+      Wander around ↓
+    </button>
+
+    <div class="hero-bottom">a tiny world of its own ♡</div>
+  </section>
+
+  <!-- MEMORIES -->
+  <section class="memories" id="memories">
+
+    <div class="section-heading">
+      <span>01 — THE LITTLE FLASHBACKS</span>
+      <h2>Pieces of a timeline</h2>
+      <p>Little scenes, little details, little everything.</p>
+    </div>
+
+    <div class="memory-grid" id="memoryGrid"></div>
+
+  </section>
+
+  <!-- RANDOM MEMORY -->
+  <section class="random-section">
+
+    <div class="section-heading">
+      <span>02 — A LITTLE DETOUR</span>
+      <h2>Remember this little corner?</h2>
+      <p>Let's see what the archive picks today.</p>
+    </div>
+
+    <button class="main-button" id="shuffle">
+      Find a random memory ✳
+    </button>
+
+    <div id="randomMemory"></div>
+
+  </section>
+
+  <!-- ENVELOPES -->
+  <section class="envelope-section">
+
+    <div class="section-heading">
+      <span>03 — SEALED LITTLE MOMENTS</span>
+      <h2>Things tucked away</h2>
+      <p>Some pages are meant to be discovered.</p>
+    </div>
+
+    <div class="envelope-grid">
+
+      <button class="envelope" data-secret="0">
+        <span>✉</span>
+        <small>OPEN WHEN CURIOUS</small>
+      </button>
+
+      <button class="envelope" data-secret="1">
+        <span>✉</span>
+        <small>A LITTLE FLASHBACK</small>
+      </button>
+
+      <button class="envelope" data-secret="2">
+        <span>✉</span>
+        <small>FROM ANOTHER DAY</small>
+      </button>
+
+    </div>
+  </section>
+
+  <!-- HIDDEN SCRAPBOOK -->
+  <section class="hidden-section">
+
+    <div class="section-heading">
+      <span>04 — THE UNFINISHED SCRAPBOOK</span>
+      <h2>Behind these pages...</h2>
+      <p>There might be something hiding here.</p>
+    </div>
+
+    <button class="main-button" id="revealPages">
+      Turn a hidden page ↗
+    </button>
+
+    <div class="hidden-page" id="hiddenPage">
+      <div class="sketch">✿</div>
+      <span>PAGE FROM THE ARCHIVE</span>
+      <h2>A little scene from the past</h2>
+      <p id="hiddenText"></p>
+      <div class="page-decoration">♡ ✳ ♡</div>
+    </div>
+
+  </section>
+
+  <!-- MODAL -->
+  <div class="modal" id="modal">
+
+    <div class="modal-card">
+
+      <button class="close" id="close">✕</button>
+
+      <div id="modalContent"></div>
+
+    </div>
+
+  </div>
+
+  <footer>
+    <div>made of tiny things & big memories ♡</div>
+    <span>END OF THIS LITTLE CHAPTER</span>
+  </footer>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
